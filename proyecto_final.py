@@ -152,7 +152,7 @@ async def on_ready():
 
 
 @bot.command()
-async def ecofacto(ctx):
+async def eco(ctx):
     if len(usados) == len(ECOFACTOS):
         usados.clear()
     if len(explicaciones_usadas) == len(EXPLICACIONES):
